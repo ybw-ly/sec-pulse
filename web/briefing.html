@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+
+<html data-section="briefing" data-suite="oss" data-theme="light" lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>开源安全脉冲 · 每日简报</title>
+<script src="/ui.js?v=a06f5db1afd9"></script><link href="/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/styles.css?v=c28e3a475358" rel="stylesheet"/>
+</head>
+<body>
+<header class="suite-header">
+<a class="jw-skip" href="#jw-main">跳到主要内容</a>
+<div class="jw-mast jw-width">
+<a aria-label="经纬 · 开源安全首页" class="jw-home" href="/"><svg aria-hidden="true" class="jw-icon jw-seal" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><rect fill="currentColor" height="24" rx="2" stroke="none" width="24"></rect><g stroke="white" stroke-width="1.15"><circle cx="12" cy="12" r="8.35"></circle><ellipse cx="12" cy="12" rx="3.6" ry="8.35"></ellipse><path d="M3.7 12h16.6M5.35 7.35Q12 10.2 18.65 7.35M5.35 16.65Q12 13.8 18.65 16.65"></path></g></svg><strong>经纬</strong></a>
+<nav aria-label="新闻平台" class="suite-sites jw-wide"><a data-port="8765" data-public="https://news.example.com/" href="https://news.example.com/">新闻脉冲</a><a data-port="8770" data-public="https://event.example.com/" href="https://event.example.com/">事件追踪</a><a data-port="8776" data-public="https://acg.example.com/" href="https://acg.example.com/">次元脉冲</a><a aria-current="page" data-port="8779" data-public="https://oss.example.com/" href="https://oss.example.com/">开源安全</a><a data-port="8792" data-public="https://books.example.com/" href="https://books.example.com/">书影</a><a data-port="8793" data-public="https://trpg.example.com/" href="https://trpg.example.com/">跑团资料</a></nav>
+<details class="jw-drop jw-picker"><summary>开源安全<svg aria-hidden="true" class="jw-icon jw-down" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></svg></summary><nav aria-label="切换新闻平台" class="suite-sites jw-pop"><a data-port="8765" data-public="https://news.example.com/" href="https://news.example.com/">新闻脉冲</a><a data-port="8770" data-public="https://event.example.com/" href="https://event.example.com/">事件追踪</a><a data-port="8776" data-public="https://acg.example.com/" href="https://acg.example.com/">次元脉冲</a><a aria-current="page" data-port="8779" data-public="https://oss.example.com/" href="https://oss.example.com/">开源安全</a><a data-port="8792" data-public="https://books.example.com/" href="https://books.example.com/">书影</a><a data-port="8793" data-public="https://trpg.example.com/" href="https://trpg.example.com/">跑团资料</a></nav></details>
+<div class="jw-tools">
+<span id="jw-date"></span>
+<button aria-controls="jw-health" aria-expanded="false" aria-haspopup="dialog" aria-label="信源体检" class="jw-button jw-health" id="jw-health-open" type="button"><svg aria-hidden="true" class="jw-icon jw-activity" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M2 12h5l3-8 4 16 3-8h5"></path></svg><span>信源体检</span></button>
+<button aria-label="切换到深色" aria-pressed="false" class="jw-button" id="jw-theme" type="button"><svg aria-hidden="true" class="jw-icon jw-moon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M20.4 14.4A9 9 0 0 1 9.6 3.6a9 9 0 1 0 10.8 10.8Z"></path></svg><svg aria-hidden="true" class="jw-icon jw-sun" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"></path></svg><span>深色</span></button>
+<details class="jw-drop" hidden="" id="jw-apps"><summary aria-label="其他应用" title="其他应用"><svg aria-hidden="true" class="jw-icon jw-menu" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M4 5h5v5H4zm11 0h5v5h-5zM4 15h5v5H4zm11 0h5v5h-5z"></path></svg></summary><div class="jw-pop"></div></details>
+</div>
+</div>
+<div class="jw-rule"><div class="jw-bar jw-width">
+<nav aria-label="站内导航" class="suite-nav"><a href="/">情报流</a><a href="/radar.html">威胁雷达</a><a aria-current="page" href="/briefing.html">每日简报</a><a href="/sources.html">信源</a></nav>
+
+</div></div>
+<div class="jw-hooks" hidden=""><a class="llm-pill" href="/briefing.html" id="llmPill"><span class="dot"></span><span id="llmText">本地模型检测中…</span></a></div></header><div id="jw-main" tabindex="-1"></div>
+<main class="wrap">
+<div class="page-head">
+<div>
+<h1 class="page-title">每日开源安全简报</h1>
+<div class="page-sub">按类别精选，自动研判仅依据已收录的条目。</div>
+</div>
+<div class="brief-win jw-period" id="briefWinSeg">
+<button class="active" data-win="24h">24 小时</button>
+<button data-win="48h">48 小时</button>
+<button data-win="7d">7 天</button>
+</div>
+</div>
+<section class="brief-top">
+<div class="panel brief-hero">
+<div class="brief-date" id="briefDate">—</div>
+<div class="brief-title">安全态势</div>
+<div class="brief-stats">
+<div class="stat-card cyan"><div class="v" id="bsTotal">—</div><div class="k" id="bsTotalK">情报总量</div></div>
+<div class="stat-card red"><div class="v" id="bsCrit">—</div><div class="k">严重 / 高危</div></div>
+<div class="stat-card orange"><div class="v" id="bsKev">—</div><div class="k">KEV 在野利用</div></div>
+<div class="stat-card pink"><div class="v" id="bsMal">—</div><div class="k">恶意包 / 供应链</div></div>
+</div>
+<div class="muted" id="briefMeta" style="font-size:12.5px">加载中…</div>
+</div>
+<div class="panel ai-panel">
+<div class="ai-head">
+<h3>🤖 本地小模型简报</h3>
+<div style="display:flex;align-items:center;gap:8px">
+<span class="ai-model" id="aiModel">—</span>
+<button class="btn" id="aiBtn">生成简报</button>
+</div>
+</div>
+<div class="muted" id="aiBody" style="font-size:13px">加载中…</div>
+</div>
+</section>
+<div class="brief-layout">
+<div id="briefSections"></div>
+<aside class="brief-side">
+<section class="panel rpanel">
+<div class="rpanel-head"><h3>🔥 最新 KEV 在野利用</h3><span class="hint">最新加入</span></div>
+<div class="kev-list" id="briefKev"><div class="loading">加载中…</div></div>
+</section>
+<section class="panel rpanel">
+<div class="rpanel-head"><h3>☠ 恶意包 / 供应链</h3><span class="hint">近期动态</span></div>
+<div class="rank-list" id="briefMal"><div class="loading">加载中…</div></div>
+</section>
+<section class="panel rpanel">
+<div class="rpanel-head"><h3>📡 来源健康</h3><span class="hint">本轮抓取覆盖</span></div>
+<div class="sec-bars" id="briefCov"><div class="loading">加载中…</div></div>
+</section>
+</aside>
+</div>
+</main>
+<footer>开源安全脉冲 · 每日简报 · 本地小模型 Ollama 生成 · 不联网调用第三方大模型</footer>
+<div class="toast" id="toast"></div>
+
+<script src="/briefing.js"></script>
+<dialog aria-labelledby="jw-health-title" class="jw-dialog" data-changes='{"alpine-news":"新增","rust-updates":"新增","debian-dsa":"新增","redhat-security":"新增","ncsc-uk":"新增","debian-lts":"新增","chainguard":"新增","cloudflare-security":"新增","docker-security":"新增","googlesec-blog":"修复"}' id="jw-health">
+<div class="jw-dhead"><h2 id="jw-health-title">开源安全 · 信源体检</h2>
+<button class="jw-button" id="jw-reload" type="button"><svg aria-hidden="true" class="jw-icon jw-i-refresh" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M20 10A8 8 0 1 0 19 16M20 4v6h-6"></path></svg>重读</button>
+<button aria-label="关闭信源体检" class="jw-button jw-close" type="button"><svg aria-hidden="true" class="jw-icon jw-i-close" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"></path></svg></button></div>
+<div class="jw-dtop">
+<p id="jw-summary" role="status"></p>
+<div class="jw-refine"><input aria-label="搜索信源、地区或语言" id="jw-find" placeholder="搜索信源、地区或语言" type="search"/>
+<select aria-label="按状态筛选" id="jw-select"><option value="">全部信源</option><option value="alert">采集异常</option><option value="added">本次新增</option><option value="other">其他调整</option><option value="off">已停用</option><option value="wait">待采集或进行中</option></select></div>
+<div class="jw-legend"><span aria-live="polite" id="jw-count"></span><span>变更标记截至 2026 年 12 月 20 日</span></div>
+</div>
+<ul aria-label="信源状态列表" id="jw-results" tabindex="0"></ul>
+<div class="jw-dfoot">状态来自最近一次采集，正常不代表有新内容。时间为北京时间。</div>
+</dialog></body>
+</html>
+

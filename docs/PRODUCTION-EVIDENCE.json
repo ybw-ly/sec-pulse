@@ -1,0 +1,316 @@
+{
+  "time": "2026-12-20 12:44:21",
+  "service": "sec-pulse",
+  "version": "1.0.0",
+  "host": "127.0.0.1",
+  "port": 8779,
+  "pid": null,
+  "health": {
+    "ok": true,
+    "service": "sec-pulse",
+    "version": "1.0.0",
+    "time": "2026-12-20T04:44:20Z",
+    "uptime_sec": 360.9,
+    "articles": 2529,
+    "sources": 31,
+    "refresh": {
+      "running": false,
+      "started_at": "2026-12-20T04:38:35Z",
+      "finished_at": "2026-12-20T04:39:10Z",
+      "done": 31,
+      "total": 31,
+      "current": [],
+      "last_new": 0
+    }
+  },
+  "axes": {
+    "T1-T6_情报采集与展示": {
+      "incumbent": "无现役同题材站（新建项目；相邻基线 global-news-timeline:8765 为全球新闻时间线）",
+      "production_workflows": [
+        "config/sources.json: 31 enabled / 31 total",
+        "config/settings.json: port=8779 scheduler=True dispatch_interval_sec=45"
+      ],
+      "production_scripts": [
+        "server/app.py",
+        "server/ingest.py",
+        "server/classify.py",
+        "server/queries.py",
+        "server/briefing.py",
+        "server/llm.py",
+        "run.bat"
+      ],
+      "running_processes": [
+        "pythonw.exe -X utf8 <WORKSPACE>\\agentworkplace3\\sec-pulse\\server\\app.py (port 8779)"
+      ],
+      "output_dirs": {
+        "<WORKSPACE>\\agentworkplace3\\sec-pulse\\data\\secpulse.db": "size=3649536 bytes, articles=2529"
+      },
+      "candidate_refs_in_prod": 31,
+      "candidate_output_count": 2529
+    },
+    "T7_本地小模型": {
+      "incumbent": "Ollama qwen3:14b（本地）",
+      "production_workflows": [
+        "server/llm.py: model=qwen3:14b, think=False, format=json, num_predict=300"
+      ],
+      "production_scripts": [
+        "server/llm.py",
+        "server/briefing.py"
+      ],
+      "running_processes": [
+        "Ollama http://127.0.0.1:11434"
+      ],
+      "output_dirs": {
+        "articles.llm_json": "done=221 pending/retry=25 failed=0 skipped=2283"
+      },
+      "candidate_refs_in_prod": 1,
+      "candidate_output_count": 221
+    }
+  },
+  "db_counts": {
+    "total_articles": 2529,
+    "kev_total": 1861,
+    "llm_status": {
+      "done": 221,
+      "pending": 25,
+      "skipped": 2283
+    },
+    "categories": {
+      "exploited": 1874,
+      "malicious": 5,
+      "news": 99,
+      "policy": 32,
+      "research": 56,
+      "supply": 74,
+      "tooling": 30,
+      "vuln": 359
+    },
+    "window_24h": 427,
+    "window_7d": 427,
+    "by_source": [
+      {
+        "source_id": "cisa-kev",
+        "source_name": "CISA KEV 在野利用目录",
+        "count": 1861,
+        "latest": "2026-12-18T12:00:00Z"
+      },
+      {
+        "source_id": "nvd-api",
+        "source_name": "NVD 最新 CVE",
+        "count": 100,
+        "latest": "2026-12-18T21:18:23Z"
+      },
+      {
+        "source_id": "oss-security",
+        "source_name": "oss-security 邮件列表",
+        "count": 60,
+        "latest": "2026-12-19T12:00:00Z"
+      },
+      {
+        "source_id": "gh-advisories",
+        "source_name": "GitHub Security Advisories",
+        "count": 50,
+        "latest": "2026-12-18T23:21:04Z"
+      },
+      {
+        "source_id": "exploitdb",
+        "source_name": "Exploit-DB",
+        "count": 47,
+        "latest": "2026-11-11T00:00:00Z"
+      },
+      {
+        "source_id": "thehackernews",
+        "source_name": "The Hacker News",
+        "count": 40,
+        "latest": "2026-12-19T07:23:54Z"
+      },
+      {
+        "source_id": "xz-aliyun",
+        "source_name": "先知社区",
+        "count": 40,
+        "latest": "2026-12-18T08:11:17Z"
+      },
+      {
+        "source_id": "darkreading",
+        "source_name": "Dark Reading",
+        "count": 30,
+        "latest": "2026-12-18T21:36:22Z"
+      },
+      {
+        "source_id": "endorlabs-blog",
+        "source_name": "Endor Labs Blog",
+        "count": 30,
+        "latest": "2026-12-16T20:36:00Z"
+      },
+      {
+        "source_id": "reversinglabs-blog",
+        "source_name": "ReversingLabs Blog",
+        "count": 30,
+        "latest": "2026-12-18T17:30:00Z"
+      },
+      {
+        "source_id": "snyk-blog",
+        "source_name": "Snyk Blog",
+        "count": 30,
+        "latest": "2026-12-18T00:00:00Z"
+      },
+      {
+        "source_id": "rustsec-commits",
+        "source_name": "RustSec Advisory DB",
+        "count": 20,
+        "latest": "2026-12-19T14:52:15Z"
+      },
+      {
+        "source_id": "trailofbits-blog",
+        "source_name": "Trail of Bits Blog",
+        "count": 16,
+        "latest": "2026-12-10T12:00:00Z"
+      },
+      {
+        "source_id": "lwn",
+        "source_name": "LWN.net Headlines",
+        "count": 15,
+        "latest": "2026-12-19T20:00:46Z"
+      },
+      {
+        "source_id": "seebug-paper",
+        "source_name": "Seebug Paper",
+        "count": 15,
+        "latest": "2026-12-18T08:33:11Z"
+      },
+      {
+        "source_id": "talos",
+        "source_name": "Cisco Talos",
+        "count": 15,
+        "latest": "2026-12-17T19:00:00Z"
+      },
+      {
+        "source_id": "unit42",
+        "source_name": "Unit 42",
+        "count": 15,
+        "latest": "2026-12-18T15:00:21Z"
+      },
+      {
+        "source_id": "citizenlab",
+        "source_name": "Citizen Lab",
+        "count": 10,
+        "latest": "2026-12-18T21:14:37Z"
+      },
+      {
+        "source_id": "github-security-blog",
+        "source_name": "GitHub Blog · Security",
+        "count": 10,
+        "latest": "2026-12-18T16:00:00Z"
+      },
+      {
+        "source_id": "helpnetsecurity",
+        "source_name": "Help Net Security",
+        "count": 10,
+        "latest": "2026-12-18T13:02:58Z"
+      },
+      {
+        "source_id": "jfrog-blog",
+        "source_name": "JFrog Blog",
+        "count": 10,
+        "latest": "2026-12-17T15:28:07Z"
+      },
+      {
+        "source_id": "krebs",
+        "source_name": "Krebs on Security",
+        "count": 10,
+        "latest": "2026-12-16T03:00:29Z"
+      },
+      {
+        "source_id": "openssf-blog",
+        "source_name": "OpenSSF 博客",
+        "count": 10,
+        "latest": "2026-12-15T22:06:21Z"
+      },
+      {
+        "source_id": "sans-isc",
+        "source_name": "SANS ISC",
+        "count": 10,
+        "latest": "2026-12-18T03:05:10Z"
+      },
+      {
+        "source_id": "securityweek",
+        "source_name": "SecurityWeek",
+        "count": 10,
+        "latest": "2026-12-19T12:58:06Z"
+      },
+      {
+        "source_id": "sonatype-blog",
+        "source_name": "Sonatype Blog",
+        "count": 10,
+        "latest": "2026-12-17T11:00:01Z"
+      },
+      {
+        "source_id": "ubuntu-usn",
+        "source_name": "Ubuntu Security Notices",
+        "count": 10,
+        "latest": "2026-12-18T02:25:54Z"
+      },
+      {
+        "source_id": "projectzero",
+        "source_name": "Google Project Zero",
+        "count": 8,
+        "latest": "2026-12-18T08:00:00Z"
+      },
+      {
+        "source_id": "therecord",
+        "source_name": "The Record",
+        "count": 5,
+        "latest": "2026-12-18T18:32:00Z"
+      },
+      {
+        "source_id": "mozilla-security",
+        "source_name": "Mozilla Security Blog",
+        "count": 2,
+        "latest": "2026-11-10T18:36:02Z"
+      }
+    ]
+  },
+  "probe": {
+    "total": 31,
+    "ok": 31,
+    "elapsed_sec": 97.4
+  },
+  "browser_e2e": {
+    "passed": 45,
+    "total": 45,
+    "elapsed_sec": 61.8,
+    "time": "2026-12-20 12:39:26"
+  },
+  "s4_eval": {
+    "n": 116,
+    "valid_schema_rate": 100.0,
+    "category_changed_rate": 4.3,
+    "severity_changed_rate": 5.2,
+    "en_title_rate": 83.2,
+    "en_summary_rate": 100.0
+  },
+  "llm": {
+    "ok": true,
+    "enabled": true,
+    "provider": "ollama",
+    "model": "qwen3:14b",
+    "available": true,
+    "online": true,
+    "queue": {
+      "pending": 24,
+      "retry": 0,
+      "done": 222,
+      "failed": 0,
+      "skipped": 2283
+    }
+  },
+  "sources_summary": {
+    "total": 31,
+    "enabled": 31,
+    "ok": 31,
+    "error": 0,
+    "idle": 0,
+    "total_articles": 2529
+  },
+  "last_refresh": "{\"ts\": \"2026-12-20T04:39:10Z\", \"ok\": 31, \"errors\": 0, \"new\": 0, \"total\": 31, \"results\": [{\"id\": \"cisa-kev\", \"ok\": true, \"items\": 1861, \"new\": 0, \"skipped_old\": 0, \"elapsed_ms\": 1903, \"error\": \"\"}, {\"id\": \"exploitdb\", \"ok\": true, \"items\": 50, \"new\": 0, \"skipped_old\": 3, \"elapsed_ms\": 1991, \"error\": \"\"}, {\"id\": \"rustsec-commits\", \"ok\": true, \"items\": 20, \"new\": 0, \"skipped_old\": 0, \"elapsed_ms\": 1954, \"error\": \"\"}, {\"id\": \"nvd-api\", \"ok\": true, \"items\": 100, \"new\": 0, \"skipped_old\": 0, \"elapsed_ms\": 2811, \"error\": \"\"}, {\"id\": \"ubuntu-usn\", \"ok\": true, \"items\": 10, \"new\": 0, \"skipped_old\": 0, \"el"
+}

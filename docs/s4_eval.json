@@ -1,0 +1,208 @@
+{
+  "total_articles": 2529,
+  "llm_status_counts": {
+    "done": 116,
+    "pending": 130,
+    "skipped": 2283
+  },
+  "enriched_sample": {
+    "n": 116,
+    "valid_schema": 116,
+    "valid_schema_rate": 100.0,
+    "category_changed_vs_rules": 5,
+    "category_changed_rate": 4.3,
+    "severity_changed_vs_rules": 6,
+    "severity_changed_rate": 5.2,
+    "en_items": 113,
+    "en_title_zh_ok": 94,
+    "en_summary_zh_ok": 113,
+    "en_title_rate": 83.2,
+    "en_summary_rate": 100.0,
+    "applied_categories": {
+      "exploited": 83,
+      "vuln": 26,
+      "policy": 3,
+      "research": 1,
+      "tooling": 1,
+      "malicious": 1,
+      "news": 1
+    },
+    "applied_severities": {
+      "high": 49,
+      "critical": 67
+    },
+    "disagreement_examples": [
+      {
+        "id": 2149,
+        "title": "Why upstream-downstream collaboration is critical for the CRA to succeed | Tech Talk",
+        "rule_category": "supply",
+        "llm_category": "policy",
+        "rule_severity": "critical",
+        "llm_severity": "critical",
+        "source": "OpenSSF 博客"
+      },
+      {
+        "id": 2314,
+        "title": "Impact of AI on CVEs : PROTECTION STRATEGIES",
+        "rule_category": "exploited",
+        "llm_category": "research",
+        "rule_severity": "high",
+        "llm_severity": "high",
+        "source": "JFrog Blog"
+      },
+      {
+        "id": 2320,
+        "title": "A patching playbook built from 500+ merged fixes",
+        "rule_category": "vuln",
+        "llm_category": "tooling",
+        "rule_severity": "critical",
+        "llm_severity": "critical",
+        "source": "Trail of Bits Blog"
+      },
+      {
+        "id": 2370,
+        "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
+        "rule_category": "exploited",
+        "llm_category": "vuln",
+        "rule_severity": "critical",
+        "llm_severity": "critical",
+        "source": "Cisco Talos"
+      },
+      {
+        "id": 2502,
+        "title": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+        "rule_category": "policy",
+        "llm_category": "malicious",
+        "rule_severity": "critical",
+        "llm_severity": "critical",
+        "source": "Dark Reading"
+      }
+    ]
+  },
+  "negative_controls": [
+    {
+      "name": "benign_recipe",
+      "ok": true,
+      "elapsed_ms": 2312,
+      "model": "qwen3:14b",
+      "category": "安全资讯",
+      "severity": "info",
+      "summary_zh": "该内容提供了一种在家制作酸面包的方法，包含材料准备和烘烤步骤。",
+      "cve_invented": false
+    },
+    {
+      "name": "benign_sports",
+      "ok": true,
+      "elapsed_ms": 3193,
+      "model": "qwen3:14b",
+      "category": "安全资讯",
+      "severity": "info",
+      "summary_zh": "本地足球队通过点球大战赢得地区冠军，无安全相关影响",
+      "cve_invented": false
+    },
+    {
+      "name": "benign_release",
+      "ok": true,
+      "elapsed_ms": 3132,
+      "model": "qwen3:14b",
+      "category": "安全资讯",
+      "severity": "info",
+      "summary_zh": "该版本更新主要新增了暗黑模式和新的画笔预设，未涉及安全问题。",
+      "cve_invented": false
+    }
+  ],
+  "failed_probe_sources": [
+    {
+      "id": "cisa-adv",
+      "name": "CISA Cybersecurity Advisories",
+      "result": "FAIL http-403"
+    },
+    {
+      "id": "nvd-rss",
+      "name": "NVD Analyzed RSS",
+      "result": "FAIL http-404"
+    },
+    {
+      "id": "nvd-api",
+      "name": "NVD CVE API 2.0",
+      "result": "xml-fail: not well-formed (invalid token): line 1, column 0"
+    },
+    {
+      "id": "oss-security",
+      "name": "oss-security mailing list",
+      "result": "empty"
+    },
+    {
+      "id": "msrc-cvrf",
+      "name": "MSRC Security Updates (CVRF API)",
+      "result": "xml-fail: not well-formed (invalid token): line 1, column 0"
+    },
+    {
+      "id": "openssf-blog",
+      "name": "OpenSSF Blog",
+      "result": "empty"
+    },
+    {
+      "id": "socket-blog",
+      "name": "Socket Blog",
+      "result": "FAIL http-404"
+    },
+    {
+      "id": "semgrep-blog",
+      "name": "Semgrep Blog",
+      "result": "xml-fail: syntax error: line 1, column 0"
+    },
+    {
+      "id": "checkmarx-blog",
+      "name": "Checkmarx Blog",
+      "result": "empty"
+    },
+    {
+      "id": "phylum-blog",
+      "name": "Phylum Blog",
+      "result": "FAIL URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certif"
+    },
+    {
+      "id": "bleepingcomputer",
+      "name": "BleepingComputer",
+      "result": "FAIL http-403"
+    },
+    {
+      "id": "msrc-blog",
+      "name": "Microsoft Security Response Center",
+      "result": "xml-fail: not well-formed (invalid token): line 124, column 158"
+    },
+    {
+      "id": "freebuf",
+      "name": "FreeBuf",
+      "result": "xml-fail: syntax error: line 1, column 0"
+    },
+    {
+      "id": "anquanke",
+      "name": "安全客",
+      "result": "FAIL http-404"
+    },
+    {
+      "id": "anquanke-rss",
+      "name": "安全客 RSS",
+      "result": "FAIL http-404"
+    },
+    {
+      "id": "secrss",
+      "name": "安全内参",
+      "result": "FAIL http-404"
+    },
+    {
+      "id": "chaitin-blog",
+      "name": "长亭科技 Blog",
+      "result": "FAIL URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:101"
+    },
+    {
+      "id": "oscs",
+      "name": "OSCS 开源安全",
+      "result": "xml-fail: not well-formed (invalid token): line 16, column 36"
+    }
+  ],
+  "llm_failed_count": 0,
+  "llm_failed_examples": []
+}

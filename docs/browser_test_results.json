@@ -1,0 +1,234 @@
+{
+  "base": "http://127.0.0.1:8779",
+  "time": "2026-12-20 12:39:26",
+  "elapsed_sec": 61.8,
+  "passed": 45,
+  "total": 45,
+  "results": [
+    {
+      "name": "index title",
+      "pass": true,
+      "detail": "开源安全脉冲 · 情报流"
+    },
+    {
+      "name": "index loads cards",
+      "pass": true,
+      "detail": "cards=11"
+    },
+    {
+      "name": "index pulse number",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "name": "index hero stats populated",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index spark 7 cols",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "index category bars",
+      "pass": true,
+      "detail": "5"
+    },
+    {
+      "name": "index llm pill on",
+      "pass": true,
+      "detail": "本地模型 qwen3:14b"
+    },
+    {
+      "name": "window 7d",
+      "pass": true,
+      "detail": "total=427"
+    },
+    {
+      "name": "llm enriched tags present",
+      "pass": true,
+      "detail": "tags=30"
+    },
+    {
+      "name": "filter category=vuln",
+      "pass": true,
+      "detail": "total=254, cards=30"
+    },
+    {
+      "name": "active chip category",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "filter ecosystem combined",
+      "pass": true,
+      "detail": "eco=Maven, total=25"
+    },
+    {
+      "name": "reset filters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "quick filter KEV",
+      "pass": true,
+      "detail": "cards=30, pills=30"
+    },
+    {
+      "name": "search CVE-2026",
+      "pass": true,
+      "detail": "total=205"
+    },
+    {
+      "name": "sort latest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sort severity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "load more",
+      "pass": true,
+      "detail": "30 -> 60"
+    },
+    {
+      "name": "article detail modal",
+      "pass": true,
+      "detail": "CVE-2026-146888 Mitel MiCollab: Mitel Mi"
+    },
+    {
+      "name": "clear window chip -> 24h",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "name": "refresh button toast",
+      "pass": true,
+      "detail": "已开始刷新全部启用来源…"
+    },
+    {
+      "name": "refresh button finishes",
+      "pass": true,
+      "detail": "源刷新完成：31 成功 / 0 失败 / 新增 0 条"
+    },
+    {
+      "name": "radar kev items",
+      "pass": true,
+      "detail": "14"
+    },
+    {
+      "name": "radar top vulns",
+      "pass": true,
+      "detail": "16"
+    },
+    {
+      "name": "radar ecosystems bars",
+      "pass": true,
+      "detail": "14"
+    },
+    {
+      "name": "radar project cloud",
+      "pass": true,
+      "detail": "16"
+    },
+    {
+      "name": "radar mal list",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "name": "radar project click -> search",
+      "pass": true,
+      "detail": "Rust"
+    },
+    {
+      "name": "briefing stats cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "briefing sections",
+      "pass": true,
+      "detail": "8"
+    },
+    {
+      "name": "briefing lead items",
+      "pass": true,
+      "detail": "11"
+    },
+    {
+      "name": "briefing local model cached render",
+      "pass": true,
+      "detail": "bullets=6"
+    },
+    {
+      "name": "briefing local model regenerate",
+      "pass": true,
+      "detail": "bullets=6 -> 6, model=qwen3:14b · 生成于 12-20 12:39"
+    },
+    {
+      "name": "briefing side panels",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "briefing window 48h",
+      "pass": true,
+      "detail": "2026年12月20日 · 星期日 · 过去 48 小时"
+    },
+    {
+      "name": "sources rows",
+      "pass": true,
+      "detail": "31"
+    },
+    {
+      "name": "sources summary cards",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "sources group filter supply",
+      "pass": true,
+      "detail": "31 -> 7"
+    },
+    {
+      "name": "sources no error rows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "no JS errors (desktop)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile no horizontal overflow",
+      "pass": true,
+      "detail": "scrollWidth=390 innerWidth=390"
+    },
+    {
+      "name": "mobile filters collapsed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile filters expand",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "mobile filter works",
+      "pass": true,
+      "detail": "cards=30"
+    },
+    {
+      "name": "no JS errors (mobile)",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

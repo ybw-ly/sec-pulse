@@ -1,0 +1,35 @@
+{
+  "service": "sec-pulse",
+  "name": "开源安全脉冲 · OSS Security Pulse",
+  "host": "127.0.0.1",
+  "port": 8779,
+  "proxy": "http://127.0.0.1:7897",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/<IP> Safari/537.36 SecPulse/1.0",
+  "db_path": "data/secpulse.db",
+  "scheduler": true,
+  "dispatch_interval_sec": 45,
+  "fetch_workers": 8,
+  "fetch_timeout": 25,
+  "max_items_default": 40,
+  "max_age_days": 120,
+  "llm": {
+    "enabled": true,
+    "provider": "ollama",
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen3:14b",
+    "fallback_models": ["gpt-oss:20b"],
+    "think": false,
+    "timeout": 90,
+    "num_predict": 300,
+    "temperature": 0.1,
+    "workers": 1,
+    "batch_per_cycle": 40,
+    "interval_sec": 0.4,
+    "max_summary_chars": 320,
+    "queue_cap": 260
+  },
+  "briefing": {
+    "default_window": "24h",
+    "max_items_per_category": 7
+  }
+}
